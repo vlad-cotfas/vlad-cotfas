@@ -40,7 +40,7 @@
 🏅 <i>Java Oracle Certified in 2013<br /></i>
 ♻️ <i>Volunteer, Treasurer at Rotaract Club 2016–2020<br /></i>
 <br />
-🟢 <i><b>Available for new roles</b> — vlad[at]digitalbinary.io<br /></i>
+🟢 <i><b>Available for new roles</b><br /></i>
 <br />
 <!--
 ► `Available to collaborate on mobile engineering, startups, or product projects — fully engaged in remote roles, including full-time, part-time, freelance, consulting, contracting, B2B, or C2C.` 💯<br />
