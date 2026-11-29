@@ -26,19 +26,22 @@
 <!--<div dir="rtl"><sub><sup><i>!Senior Mobile Consultant Engineer — 🎢 Delivering top-quality solutions worldwide</i></sup></sub></div>-->
 
 <br />
-⚡ <i>Senior Software Engineer with 10+ Yrs Exp<br /></i>
-🗺️ <i>Digital Remote since 2015<br /></i>
+🧩 <i>Delivered features for 50M+ mobile users<br /></i>
+✨ <i>AI chat features in production on iOS &amp; Android<br /></i>
+⚡ <i>Senior Mobile Engineer with 10+ Yrs Exp<br /></i>
 🤖 <i>Android Engineer since 2012<br /></i>
 📱 <i>Apple / iOS Developer since 2017<br /></i>
-💻 <i>Java Backend Engineer for 3 years<br /></i>
-🏅 <i>Java Oracle Certified in 2013<br /></i>
-♻️ <i>Volunteer, Treasurer at Rotaract Club in 2019<br /></i>
+🔀 <i>React Native &amp; Kotlin Multiplatform<br /></i>
+💻 <i>Backend: Java, Node.js &amp; AI / LLM APIs<br /></i>
+💯 <i>TOPTAL Verified Expert (top 3%) since 2024<br /></i>
 📲 <i>LinkedIn "Top Mobile Apps Voice" in 2024<br /></i>
-💯 <i>Freelance TOPTAL Member since 2024<br /></i>
+🗺️ <i>Digital Remote since 2015<br /></i>
 🎓 <i>Master in Information Technology, MSc, BEng-BSc<br /></i>
-🧩 <i>Delivered features for 50M+ mobile devices<br /></i>
+🏅 <i>Java Oracle Certified in 2013<br /></i>
+♻️ <i>Volunteer, Treasurer at Rotaract Club 2016–2020<br /></i>
 <br />
-
+🟢 <i><b>Available for new roles</b> — vlad[at]digitalbinary.io<br /></i>
+<br />
 <!--
 ► `Available to collaborate on mobile engineering, startups, or product projects — fully engaged in remote roles, including full-time, part-time, freelance, consulting, contracting, B2B, or C2C.` 💯<br />
 <br />
