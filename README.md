@@ -24,6 +24,8 @@
 <!--<div dir="rtl"><sub><sup><i>!Vlad Cotfas — Delivering elite solutions from anywhere</i></sup></sub></div>-->
 
 <!--<div dir="rtl"><sub><sup><i>!Senior Mobile Consultant Engineer — 🎢 Delivering top-quality solutions worldwide</i></sup></sub></div>-->
+<br />
+🟢 <i><b>Available for new roles!</b><br /></i>
 
 <br />
 🧩 <i>Delivered features for 50M+ mobile users<br /></i>
@@ -39,8 +41,6 @@
 🎓 <i>Master in Information Technology, MSc, BEng-BSc<br /></i>
 🏅 <i>Java Oracle Certified in 2013<br /></i>
 ♻️ <i>Volunteer, Treasurer at Rotaract Club 2016–2020<br /></i>
-<br />
-🟢 <i><b>Available for new roles</b><br /></i>
 <br />
 <!--
 ► `Available to collaborate on mobile engineering, startups, or product projects — fully engaged in remote roles, including full-time, part-time, freelance, consulting, contracting, B2B, or C2C.` 💯<br />
