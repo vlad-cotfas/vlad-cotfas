@@ -33,7 +33,7 @@
 ⚡ <i>Senior Mobile Engineer with 10+ Yrs Exp<br /></i>
 🤖 <i>Android Engineer since 2012<br /></i>
 📱 <i>Apple / iOS Developer since 2017<br /></i>
-🔀 <i>React Native &amp; Kotlin Multiplatform<br /></i>
+⚛️ <i>React Native &amp; Kotlin Multiplatform<br /></i>
 💻 <i>Backend: Java, Node.js &amp; AI / LLM APIs<br /></i>
 💯 <i>TOPTAL Verified Expert (top 3%) since 2024<br /></i>
 📲 <i>LinkedIn "Top Mobile Apps Voice" in 2024<br /></i>
@@ -47,7 +47,7 @@
 <br />
 -->
 
-📍 If you want to chat with me, you can find me at — <b>linkedin.com/in/vladcotfas</b> / <b>vlad<span>@</span>digitalbinary.io</b> 📩<br />
+📍 If you want to chat, you can find me at — <b>linkedin.com/in/vladcotfas</b> / <b>vlad<span>@</span>digitalbinary.io</b> 📩 / <b>cal.com/vladcotfas</b> 📅<br />
 
 <!--
 <details><summary>🤝 𝗥𝗲𝗰𝗼𝗺𝗺𝗲𝗻𝗱𝗮𝘁𝗶𝗼𝗻 (click to expand)</summary>
@@ -271,7 +271,7 @@ _ ► 𝘛𝘳𝘢𝘤𝘬𝘱𝘢𝘥 𝘔𝘢𝘤 𝘈𝘱𝘱𝘭𝘪𝘤𝘢
 
 
 -----------------
-> ⚠️ <i>Disclaimer: This is my professional account, made public for transparency. The showcased work represents only a fraction of my career — most of it resides in private repositories, where I’ve delivered backend and mobile solutions for top-tier companies using Java, Kotlin, Swift, and React Native.</i>
+> ⚠️ <i>Disclaimer: This is my professional account, made public for transparency. The showcased work <b>represents only a fraction of my career — most of it lives in private repositories under NDA, where I have delivered backend and mobile solutions for top-tier companies using Java, Kotlin, Swift, and React Native.</b></i>
 
 </br>
 
