@@ -271,7 +271,7 @@ _ ► 𝘛𝘳𝘢𝘤𝘬𝘱𝘢𝘥 𝘔𝘢𝘤 𝘈𝘱𝘱𝘭𝘪𝘤𝘢
 
 
 -----------------
-> ⚠️ <i>Disclaimer: This is my professional account, made public for transparency. The showcased work <b>represents only a fraction of my career — most of it lives in private repositories under NDA, where I’ve delivered backend and mobile solutions for top-tier companies using Java, Kotlin, Swift, and React Native.</b></i>
+> ⚠️ <i>Disclaimer: This is my professional account, made public for transparency. The showcased work <b>represents only a fraction of my career — most of it lives in private repositories under NDA, where I have delivered backend and mobile solutions for top-tier companies using Java, Kotlin, Swift, and React Native.</b></i>
 
 </br>
 
