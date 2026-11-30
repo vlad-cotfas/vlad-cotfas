@@ -33,7 +33,7 @@
 ⚡ <i>Senior Mobile Engineer with 10+ Yrs Exp<br /></i>
 🤖 <i>Android Engineer since 2012<br /></i>
 📱 <i>Apple / iOS Developer since 2017<br /></i>
-🔀 <i>React Native &amp; Kotlin Multiplatform<br /></i>
+⚛️ <i>React Native &amp; Kotlin Multiplatform<br /></i>
 💻 <i>Backend: Java, Node.js &amp; AI / LLM APIs<br /></i>
 💯 <i>TOPTAL Verified Expert (top 3%) since 2024<br /></i>
 📲 <i>LinkedIn "Top Mobile Apps Voice" in 2024<br /></i>
@@ -47,7 +47,7 @@
 <br />
 -->
 
-📍 If you want to chat with me, you can find me at — <b>linkedin.com/in/vladcotfas</b> / <b>vlad<span>@</span>digitalbinary.io</b> 📩<br />
+📍 If you want to chat with me, you can find me at — <b>linkedin.com/in/vladcotfas</b> / <b>vlad<span>@</span>digitalbinary.io</b> 📩 / <b>cal.com/vladcotfas</b> 📅<br />
 
 <!--
 <details><summary>🤝 𝗥𝗲𝗰𝗼𝗺𝗺𝗲𝗻𝗱𝗮𝘁𝗶𝗼𝗻 (click to expand)</summary>
