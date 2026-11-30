@@ -47,7 +47,7 @@
 <br />
 -->
 
-📍 If you want to chat with me, you can find me at — <b>linkedin.com/in/vladcotfas</b> / <b>vlad<span>@</span>digitalbinary.io</b> 📩 / <b>cal.com/vladcotfas</b> 📅<br />
+📍 If you want to chat, you can find me at — <b>linkedin.com/in/vladcotfas</b> / <b>vlad<span>@</span>digitalbinary.io</b> 📩 / <b>cal.com/vladcotfas</b> 📅<br />
 
 <!--
 <details><summary>🤝 𝗥𝗲𝗰𝗼𝗺𝗺𝗲𝗻𝗱𝗮𝘁𝗶𝗼𝗻 (click to expand)</summary>
